@@ -1,0 +1,14 @@
+rift-smp:
+  # IP адрес сервера Rift SMP
+  ip: "riftsmpgood.falixsrv.me"
+
+  # Порт сервера Rift SMP (25565 — стандартный; если хост выдал другой порт, укажи его)
+  port: 25565
+
+  # Сообщение в чат при вводе /riftsmp (поддерживает MiniMessage)
+  info-lines:
+    - "<dark_purple>----------------------------------------</dark_purple>"
+    - "<bold><light_purple>RIFT SMP</bold> <gray>- новый параллельный сервер</gray>"
+    - "<gray>IP сервера: <yellow><click:copy_to_clipboard:'{ip}'><hover:show_text:'<green>Нажмите, чтобы скопировать IP'>{ip}</hover></click></yellow>"
+    - "<gray>Особенности: <red>хардкор (бан на 1 день за смерть)</red>, <gold>орбиталки</gold>, <aqua>полная свобода действий</aqua>."
+    - "<dark_purple>----------------------------------------</dark_purple>"
