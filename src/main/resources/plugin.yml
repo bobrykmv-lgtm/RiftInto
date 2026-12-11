@@ -1,0 +1,16 @@
+name: RiftInfo
+version: 1.0.0
+main: gg.chaossmp.riftinfo.RiftInfoPlugin
+api-version: "1.21"
+description: Показывает IP и информацию о сервере Rift SMP по команде /riftsmp
+
+commands:
+  riftsmp:
+    description: Показать IP и информацию о Rift SMP
+    usage: /riftsmp
+    aliases: [riftinfo]
+
+permissions:
+  riftsmp.admin:
+    description: Перезагрузка конфигурации RiftInfo
+    default: op
